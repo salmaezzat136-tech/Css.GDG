@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Registration Form</title>
+</head>
+<body>
+
+    <!-- First: Questions -->
+
+    <!-- Q1: Placeholder displays a hint inside the input,
+    while value sets the default value. -->
+
+    <!-- Q2: Required makes the input field mandatory. -->
+
+    <!-- Q3: Radio allows one choice,
+    while checkbox allows multiple choices. -->
+
+
+    <!-- Second: Practical Task -->
+
+    <h1>Registration Form</h1>
+
+    <form>
+
+        <div>
+            <label for="fullname">Full Name</label>
+            <input type="text" id="fullname" name="fullname"
+            placeholder="Enter your full name" required>
+        </div>
+
+        <br>
+
+        <div>
+            <label for="email">Email</label>
+            <input type="email" id="email" name="email"
+            placeholder="Enter your email" required>
+        </div>
+
+        <br>
+
+        <div>
+            <label for="password">Password</label>
+            <input type="password" id="password" name="password"
+            placeholder="Enter your password" required>
+        </div>
+
+        <br>
+
+        <div>
+            <label for="phone">Phone Number</label>
+            <input type="tel" id="phone" name="phone"
+            placeholder="Enter your phone number">
+        </div>
+
+        <br>
+
+        <div>
+            <label for="birth">Date of Birth</label>
+            <input type="date" id="birth" name="birth">
+        </div>
+
+        <br>
+
+        <div>
+            <label>Gender</label>
+
+            <input type="radio" id="male" name="gender" value="male">
+            <label for="male">Male</label>
+
+            <input type="radio" id="female" name="gender" value="female">
+            <label for="female">Female</label>
+        </div>
+
+        <br>
+
+        <div>
+            <label>Skills</label>
+
+            <input type="checkbox" id="html" name="skills" value="HTML">
+            <label for="html">HTML</label>
+
+            <input type="checkbox" id="css" name="skills" value="CSS">
+            <label for="css">CSS</label>
+
+            <input type="checkbox" id="javascript" name="skills" value="JavaScript">
+            <label for="javascript">JavaScript</label>
+        </div>
+
+        <br>
+
+        <div>
+            <label for="country">Country</label>
+
+            <select id="country" name="country">
+                <option value="">Select Country</option>
+                <option value="Egypt">Egypt</option>
+                <option value="USA">USA</option>
+                <option value="UAE">UAE</option>
+            </select>
+        </div>
+
+        <br>
+
+        <div>
+            <label for="image">Upload Image</label>
+            <input type="file" id="image" name="image">
+        </div>
+
+        <br>
+
+        <input type="submit" value="Submit">
+
+    </form>
+
+</body>
+</html>
